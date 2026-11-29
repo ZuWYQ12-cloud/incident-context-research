@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "recorded_date": "2026-11-29",
+  "reviewer": "Малахов Артём Сергеевич",
+  "preparation": "Эталонные ответы подготовлены ИИ-ассистентом по материалам инцидентов.",
+  "review_scope": "Автор проекта подтвердил согласие с выводами двух исправленных эталонов в переписке. Это не утверждение о независимой проверке каждого предложения.",
+  "decision": "conclusions_agreed",
+  "independent_expert_review": false,
+  "draft_file": "DEVELOPMENT_GOLD_DRAFT.json",
+  "draft_sha256": "65b37896ae84b0c0363266803b32cd13028da906798af920a3ab32643de5457c",
+  "examples": [
+    {
+      "case_id": "C01",
+      "incident_id": "2af2c6c90b8148b083db70298e36743f",
+      "answer_sha256": "5af5bcf380478389ca835f014c3c9a1fcf8ce97d48d36e09b1767dec52b82c97",
+      "decision": "conclusions_agreed"
+    },
+    {
+      "case_id": "C03",
+      "incident_id": "d960815dcd5641eca13be85f354050ad",
+      "answer_sha256": "0c17d89b42fbbcf038870c6fcf6fa4c6a3a254a13ca3968541596b3410d45c32",
+      "decision": "conclusions_agreed"
+    }
+  ],
+  "limitations": [
+    "Оценки исходных ответов Qwen issues_found не изменяются.",
+    "Эта запись не разрешает считать C01/C03 независимой тестовой выборкой.",
+    "Проверка источников хранится отдельно в results/inventory/gold-check-20261129T165032.json; её файл здесь не перечитывался.",
+    "Поля human_approved в исходном черновике не изменены; данная запись фиксирует только явно выраженное согласие с выводами."
+  ]
+}

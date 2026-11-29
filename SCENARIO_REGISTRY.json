@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "status": "draft",
+  "date": "2026-11-29",
+  "scope": "Реестр происхождения; разделение обучения и независимой проверки ещё не утверждено.",
+  "cases": [
+    {
+      "case_id": "C01",
+      "incident_id": "2af2c6c90b8148b083db70298e36743f",
+      "family": "database_authentication",
+      "operator_intervention": "Неверный пароль подключения API",
+      "observed_signature": "password authentication failed for user \"eval_auth\"",
+      "partition": "development",
+      "held_out_eligible": false,
+      "reason": "Ответ и материалы просмотрены; использованы для разработки подготовки контекста и проверок.",
+      "gold_status": "assistant_draft_requires_human_review",
+      "provenance": "results/raw/monitor-incidents/2af2c6c90b8148b083db70298e36743f/model-review-001",
+      "related_candidates": ["experiments/context-method-dev/incident-002-sources.json"],
+      "relation_status": "Тот же класс ошибки; связь исходных сценариев и шаблонов требует проверки. Не распределять автоматически между частями."
+    },
+    {
+      "case_id": "C03",
+      "incident_id": "d960815dcd5641eca13be85f354050ad",
+      "family": "database_table_privileges",
+      "operator_intervention": "Отзыв SELECT у eval_auth на public.production_tasks",
+      "observed_signature": "permission denied for table production_tasks",
+      "partition": "development",
+      "held_out_eligible": false,
+      "reason": "Материалы и ответ просмотрены; использованы для разработки отбора traceback.",
+      "gold_status": "assistant_draft_requires_human_review",
+      "provenance": "results/raw/monitor-incidents/d960815dcd5641eca13be85f354050ad/model-review-001",
+      "related_candidates": ["experiments/context-method-dev/incident-003-pair/input.json"],
+      "relation_status": "Тот же класс ошибки; учитывать общий стенд и сценарий при разделении."
+    }
+  ],
+  "pending_families": [
+    {"family": "api_process_or_connectivity", "status": "historical_development_cases_need_provenance_mapping", "note": "Завершение процесса и отказ соединения не равны доказанной причине остановки контейнера."},
+    {"family": "name_resolution", "status": "new_cases_not_collected"},
+    {"family": "relation_or_schema", "status": "new_cases_not_collected"},
+    {"family": "insufficient_or_conflicting_evidence", "status": "new_cases_not_collected"}
+  ],
+  "split_rules": [
+    "Все копии, seeds, варианты контекста и производные одного исходного сценария остаются в одной части.",
+    "Разделять по происхождению и семействам шаблонов до генерации обучающих производных, а не случайно по файлам ответов.",
+    "Новые временные метки и имена пользователей не создают независимый сценарий.",
+    "Похожие случаи из одного семейства требуют проверки на утечку шаблонов; общность класса ошибки сама по себе не устанавливает независимость.",
+    "Операторская причина не включается в модельный вход, если она не входит в доступные наблюдения.",
+    "C01/C03 не назначаются независимыми тестовыми данными даже после исправления ответов."
+  ]
+}
