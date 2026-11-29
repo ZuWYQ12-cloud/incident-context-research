@@ -47,8 +47,8 @@
       "partition": "development",
       "held_out_eligible": false,
       "reason": "Сценарий создан и ответ просмотрен в ходе разработки данных.",
-      "gold_status": "not_prepared",
-      "assessment_status": "requires_archive_verification",
+      "gold_status": "author_agreed_with_conclusions_not_independent_review",
+      "assessment_status": "current_issues_found_reported_by_archive",
       "provenance": "results/raw/monitor-incidents/2d193c89c6504c60bd97f433b73cab45/model-review-001",
       "scenario_run": "results/raw/20261129T142248-C04-monitor-15217",
       "related_candidates": [
@@ -64,7 +64,8 @@
       ],
       "automatically_flagged": [
         "possible_http_status_mismatch"
-      ]
+      ],
+      "gold_review_file": "DEVELOPMENT_GOLD_C04_REVIEW_2026-11-29.json"
     }
   ],
   "pending_families": [

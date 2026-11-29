@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "recorded_date": "2026-11-29",
+  "reviewer": "Малахов Артём Сергеевич",
+  "preparation": "Эталонный ответ C04 подготовлен ИИ-ассистентом по материалам инцидента.",
+  "review_scope": "Автор проекта подтвердил согласие с выводами в переписке.",
+  "decision": "conclusions_agreed",
+  "independent_expert_review": false,
+  "draft_file": "DEVELOPMENT_GOLD_C04_DRAFT.json",
+  "draft_sha256": "9a7f12e13f246b493030a783338ea9844cd5611734c0687ce33c4ad7bcaa802a",
+  "examples": [
+    {
+      "case_id": "C04",
+      "incident_id": "2d193c89c6504c60bd97f433b73cab45",
+      "answer_sha256": "e93f988cfbb2c55f1a81355249feb4195bc97b0bbf692e03092f2adb34b9515f",
+      "decision": "conclusions_agreed"
+    }
+  ],
+  "technical_check": {
+    "file": "results/inventory/gold-C04-check-20261129T173647.json",
+    "reported_matches": 4,
+    "basis": "Вывод проверки предоставлен пользователем; файл отчёта здесь не перечитывался."
+  },
+  "limitations": [
+    "Исходная оценка ответа Qwen issues_found не изменяется.",
+    "C04 остаётся случаем разработки, не независимой тестовой выборкой.",
+    "Поля исходного черновика не изменены; согласие хранится отдельно."
+  ]
+}
