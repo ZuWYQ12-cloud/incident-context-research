@@ -1,0 +1,1232 @@
+{
+  "inventory_sha256": "42334b4e744a7e4b0c67b9e08113abdbd3e00f973a27ac04d86ef8713af775b0",
+  "answer_files": 80,
+  "unique_answer_hashes": 54,
+  "non_demo_answer_files": 78,
+  "unique_non_demo_answer_hashes": 53,
+  "limit_reached_files": 11,
+  "limit_reached_unique_answer_hashes": 10,
+  "classification_basis": "Paths, recorded metadata and development history; not independent incident identification or semantic assessment. Identical hashes do not establish copying versus repeated generation.",
+  "answers": [
+    {
+      "path": "results/context-comparison-001/A-seed-42/answer.txt",
+      "sha256": "75c8354cbbf93358b3857bc0b959d634ca24b756ac30240acc344f3e6c0ce354",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 505,
+        "output_tokens": 694,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-001/A-seed-43/answer.txt",
+      "sha256": "9ca1f377b653a2fb8801127f999faaa21ed367e02c9131cfea2f056da18e840e",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 505,
+        "output_tokens": 589,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-001/A-seed-44/answer.txt",
+      "sha256": "6f178d8bb7b09eded13eaba0df684f20ad2f72f402c285951fa41429b65c21f1",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 505,
+        "output_tokens": 624,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-001/B-seed-42/answer.txt",
+      "sha256": "ce96dce10543c8d532ccf13ff8e36ea8f281a89bfa6c862ad3e890695a530174",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 613,
+        "output_tokens": 667,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-001/B-seed-43/answer.txt",
+      "sha256": "6f613d8e2b0f88c05dd418e634e00734dbf63bcb725080971dde5f1efa316f1f",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 613,
+        "output_tokens": 720,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-001/B-seed-44/answer.txt",
+      "sha256": "1479f1a92ddfbdb03e8ac010a33b4685cadea968ebb655de3ccdcb54eda015d7",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 613,
+        "output_tokens": 567,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-001/C-seed-42/answer.txt",
+      "sha256": "9c3be9023b6285253d1bffff93999234256dc7fbf848685dfcaec7b7f5b1cbca",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 613,
+        "output_tokens": 475,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-001/C-seed-43/answer.txt",
+      "sha256": "68dc1f3e28e36f8555f9aab91e29b4c07b49d5bfe40ca401b7e45f54319653c8",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 613,
+        "output_tokens": 745,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-001/C-seed-44/answer.txt",
+      "sha256": "3ba01389446c07060fa4c01584ea1d0893e5ef293430ea1a70cfe44228691e78",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 613,
+        "output_tokens": 609,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-001/duplicates/B-seed-42-repeat/answer.txt",
+      "sha256": "ce96dce10543c8d532ccf13ff8e36ea8f281a89bfa6c862ad3e890695a530174",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 613,
+        "output_tokens": 667,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-002/A-seed-42/answer.txt",
+      "sha256": "5408411110ce06ee54048d587ab49841da79f6cfea83dbf94097b15f18507d9c",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 520,
+        "output_tokens": 618,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-002/A-seed-43/answer.txt",
+      "sha256": "412948d01367ecada32aeced3903c5884001427327b9befd14fd6b652b6193d4",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 520,
+        "output_tokens": 573,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-002/A-seed-44/answer.txt",
+      "sha256": "e027e815200d6fe0e3576aeb4243eb7c3dbc1ca9b9fd7551906350ce0374334f",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 520,
+        "output_tokens": 551,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-002/B-seed-42/answer.txt",
+      "sha256": "f0bcbcfdcc77b35d6a09a0ea0cc84e913518a8a8bab4616902267a66f6910677",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 680,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/context-comparison-002/B-seed-43/answer.txt",
+      "sha256": "b6547494a8593dfb68cf73e4957e91aff1c1833fdae077cc03376efb1cb2027b",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 680,
+        "output_tokens": 646,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-002/B-seed-44/answer.txt",
+      "sha256": "d0c9a1591cd5d38258f233940b831e51b79b671700d3adaca30e997d46bec0ff",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 680,
+        "output_tokens": 682,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-002/C-seed-42/answer.txt",
+      "sha256": "890cea1ee3a1a55827d43256111ff0a10020c1d22c7d422b197c1176ca3d1766",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 680,
+        "output_tokens": 612,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-002/C-seed-43/answer.txt",
+      "sha256": "02257815a0e60e473bb41f99c8bb95d7f0693d201652993e2efa7c1ae2de53d4",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 680,
+        "output_tokens": 713,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/context-comparison-002/C-seed-44/answer.txt",
+      "sha256": "45190688078d061825abd18511e3a7c3b2faa3b034e07d143bfa1dd28958eecd",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 680,
+        "output_tokens": 693,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/diagnosis-001/answer.txt",
+      "sha256": "9310522ec35960eafe9dda4d3892c1b6a1bbd3f5f0e4cdf9b3073b53185ec37d",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 615,
+        "output_tokens": 680,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261021T122854609061Z/answer.txt",
+      "sha256": "9310522ec35960eafe9dda4d3892c1b6a1bbd3f5f0e4cdf9b3073b53185ec37d",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 615,
+        "output_tokens": 680,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261022T124337551675Z/answer.txt",
+      "sha256": "75c8354cbbf93358b3857bc0b959d634ca24b756ac30240acc344f3e6c0ce354",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 505,
+        "output_tokens": 694,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261022T125043398253Z/answer.txt",
+      "sha256": "ce96dce10543c8d532ccf13ff8e36ea8f281a89bfa6c862ad3e890695a530174",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 613,
+        "output_tokens": 667,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261022T125620193278Z/answer.txt",
+      "sha256": "ce96dce10543c8d532ccf13ff8e36ea8f281a89bfa6c862ad3e890695a530174",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 613,
+        "output_tokens": 667,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261022T125949523147Z/answer.txt",
+      "sha256": "9c3be9023b6285253d1bffff93999234256dc7fbf848685dfcaec7b7f5b1cbca",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 613,
+        "output_tokens": 475,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261022T130044163465Z/answer.txt",
+      "sha256": "9ca1f377b653a2fb8801127f999faaa21ed367e02c9131cfea2f056da18e840e",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 505,
+        "output_tokens": 589,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261022T130111149933Z/answer.txt",
+      "sha256": "6f613d8e2b0f88c05dd418e634e00734dbf63bcb725080971dde5f1efa316f1f",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 613,
+        "output_tokens": 720,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261022T130143290278Z/answer.txt",
+      "sha256": "68dc1f3e28e36f8555f9aab91e29b4c07b49d5bfe40ca401b7e45f54319653c8",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 613,
+        "output_tokens": 745,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261022T130835608952Z/answer.txt",
+      "sha256": "6f178d8bb7b09eded13eaba0df684f20ad2f72f402c285951fa41429b65c21f1",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 505,
+        "output_tokens": 624,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261022T130904230565Z/answer.txt",
+      "sha256": "1479f1a92ddfbdb03e8ac010a33b4685cadea968ebb655de3ccdcb54eda015d7",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 613,
+        "output_tokens": 567,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261022T130929958776Z/answer.txt",
+      "sha256": "3ba01389446c07060fa4c01584ea1d0893e5ef293430ea1a70cfe44228691e78",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 613,
+        "output_tokens": 609,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261102T190940587546Z/answer.txt",
+      "sha256": "5408411110ce06ee54048d587ab49841da79f6cfea83dbf94097b15f18507d9c",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 520,
+        "output_tokens": 618,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261102T191127787696Z/answer.txt",
+      "sha256": "f0bcbcfdcc77b35d6a09a0ea0cc84e913518a8a8bab4616902267a66f6910677",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 680,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261102T191258919558Z/answer.txt",
+      "sha256": "890cea1ee3a1a55827d43256111ff0a10020c1d22c7d422b197c1176ca3d1766",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 680,
+        "output_tokens": 612,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261102T191406028599Z/answer.txt",
+      "sha256": "412948d01367ecada32aeced3903c5884001427327b9befd14fd6b652b6193d4",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 520,
+        "output_tokens": 573,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261102T191441805497Z/answer.txt",
+      "sha256": "b6547494a8593dfb68cf73e4957e91aff1c1833fdae077cc03376efb1cb2027b",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 680,
+        "output_tokens": 646,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261102T191517641319Z/answer.txt",
+      "sha256": "02257815a0e60e473bb41f99c8bb95d7f0693d201652993e2efa7c1ae2de53d4",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 680,
+        "output_tokens": 713,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261102T191649025204Z/answer.txt",
+      "sha256": "e027e815200d6fe0e3576aeb4243eb7c3dbc1ca9b9fd7551906350ce0374334f",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 520,
+        "output_tokens": 551,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261102T191723037249Z/answer.txt",
+      "sha256": "d0c9a1591cd5d38258f233940b831e51b79b671700d3adaca30e997d46bec0ff",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 680,
+        "output_tokens": 682,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/diagnosis-20261102T191805695110Z/answer.txt",
+      "sha256": "45190688078d061825abd18511e3a7c3b2faa3b034e07d143bfa1dd28958eecd",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 680,
+        "output_tokens": 693,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/incident-003-pair-001/baseline-seed-42/answer.txt",
+      "sha256": "9fef7ebc4551be3a84f80801c3c70a0f514be6bf33752fa3a32bde411ef6035e",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 8441,
+        "output_tokens": 551,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/incident-003-pair-001/baseline-seed-43/answer.txt",
+      "sha256": "4e531c6b9039481f6e8482f7b3e250615012026a374e59ba8d1f34beba00c655",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 8441,
+        "output_tokens": 554,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/incident-003-pair-001/baseline-seed-44/answer.txt",
+      "sha256": "88f417cd844307c7583550b12448fc1b923a21bece2d6fd8b116bf9ea0fad25f",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 8441,
+        "output_tokens": 607,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/incident-003-pair-001/with-rules-seed-42/answer.txt",
+      "sha256": "a73b7f2fa3d96d025f17dbe455b4a8480745a9c2001f2db28ac2372b343389ee",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 8556,
+        "output_tokens": 702,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/incident-003-pair-001/with-rules-seed-43/answer.txt",
+      "sha256": "c0313f8536f6723dd524951dda5dfb01f17fd1c1c7c0936bc1fc7e7c08b7c991",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 8556,
+        "output_tokens": 874,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/incident-003-pair-001/with-rules-seed-44/answer.txt",
+      "sha256": "d9f5bc5ebabb6bc280b3166b32c54246821f1e01387563072ca0995131f25ed1",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 8556,
+        "output_tokens": 503,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/P0-seed-42/answer.txt",
+      "sha256": "d0442c2385ae430948191cdc5e9c902435d47b0912a040dc1bc3d419193ac6aa",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 1703,
+        "output_tokens": 658,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/P0-seed-43/answer.txt",
+      "sha256": "f3361bdc9038e927ba39823d41fdb1709be7cd83fa8bdabe030c198763915839",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 1703,
+        "output_tokens": 760,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/P0-seed-44/answer.txt",
+      "sha256": "f4fb1ce568f63864fe8b5fb77525ea3f21bdc589eadb101e93440ec211c0d086",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 1703,
+        "output_tokens": 549,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/P1-seed-42/answer.txt",
+      "sha256": "757802d8b289a3f3c546020a3e56a750492b0199d1e04d4280acc0abf32468d2",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 1807,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/P1-seed-43/answer.txt",
+      "sha256": "bd3197732ff4725373f6f13efc9ce27f34047d6d730735aff5f48f986a924970",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 1807,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/P1-seed-44/answer.txt",
+      "sha256": "9e6e1ceac2b5ee0020d8978755b0b2883ff1d0429e1f18afbf8cd318319613f4",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 1807,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/S0-seed-42/answer.txt",
+      "sha256": "7c259442045d70e9ee1c00500ddf844e8b7ed5f3f932d599568f0f20f4776958",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 1807,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/S0-seed-43/answer.txt",
+      "sha256": "6fc8693ff88002d986fa4468ff19dd819573e89aabe96f92d6cc029e59a572f8",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 1807,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/S0-seed-44/answer.txt",
+      "sha256": "bd673ac7e886ac9be18278e17e078914df38434d5ea9b6a6c19c6399f05295b4",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 1807,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/S1-seed-42/answer.txt",
+      "sha256": "da38b4553b334c9ca3a3dfe6e4f90ba1b2a4f208b7c0b6baf82937585a12bc30",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 1911,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/S1-seed-43/answer.txt",
+      "sha256": "81b3c6ab7b22416167231c2f3b99993c3113e0edacf2af712c32d2f32761a738",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 1911,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/raw/method-dev-001/S1-seed-44/answer.txt",
+      "sha256": "e625f65f7be65fd825967ad7d8d49c687e297568fa40925b148212086aa74664",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 1911,
+        "output_tokens": 768,
+        "token_limit_reached": true
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/P0-seed-42/answer.txt",
+      "sha256": "d0442c2385ae430948191cdc5e9c902435d47b0912a040dc1bc3d419193ac6aa",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 1703,
+        "output_tokens": 658,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/P0-seed-43/answer.txt",
+      "sha256": "f3361bdc9038e927ba39823d41fdb1709be7cd83fa8bdabe030c198763915839",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 1703,
+        "output_tokens": 760,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/P0-seed-44/answer.txt",
+      "sha256": "f4fb1ce568f63864fe8b5fb77525ea3f21bdc589eadb101e93440ec211c0d086",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 1703,
+        "output_tokens": 549,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/P1-seed-42/answer.txt",
+      "sha256": "c8517a9c717b98cbd414947ffc15b61bd7e91a07a7ab18177b6ad45b12c09613",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 1807,
+        "output_tokens": 1011,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/P1-seed-43/answer.txt",
+      "sha256": "00f7ef981709216041202c8a894bc403d170d3eacd305e4d0012c86b35308a42",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 1807,
+        "output_tokens": 982,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/P1-seed-44/answer.txt",
+      "sha256": "a81f12271949a6721410e4b5c995b9cbeecd10997936cf610577ecc47c640529",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 1807,
+        "output_tokens": 799,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/S0-seed-42/answer.txt",
+      "sha256": "84b880373ef0146993de4b3374d34ad54f618edf5ee0768f9e497210e9df46ad",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 1807,
+        "output_tokens": 922,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/S0-seed-43/answer.txt",
+      "sha256": "03d2c4d8fffb71feeb5e663ddb223a0a30a5b7345a5c8a06d2ff1c28d9fb8b61",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 1807,
+        "output_tokens": 848,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/S0-seed-44/answer.txt",
+      "sha256": "ca8a32fca998ed5c4bc2e0d355ccbca6dbd7ee2c078971caa37327b1078a0bf0",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 1807,
+        "output_tokens": 775,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/S1-seed-42/answer.txt",
+      "sha256": "0857d8b974596582f5397be197b415c9eec39d6fb29be4e4d8a55ba21eaed2ba",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 1911,
+        "output_tokens": 870,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/S1-seed-43/answer.txt",
+      "sha256": "7dc1cecdb0eb04b5236243c22a910276a512aa1c3ee16cfe1038f68cb17810ab",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 43,
+        "input_tokens": 1911,
+        "output_tokens": 871,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/method-dev-002/S1-seed-44/answer.txt",
+      "sha256": "3aee97f50af67264f990e04ee578c0ee53fad8b4a494e38728482d6e3339a1e5",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 44,
+        "input_tokens": 1911,
+        "output_tokens": 1255,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/monitor-incidents/108df2a7f9ad49f487619bdac8633a6d/model-review-001/generation/answer.txt",
+      "sha256": "a3568bfa0bf6596dbb8a4ca2dda2cea2464f9fa78dbba84506648e7dc6428b0f",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 2116,
+        "output_tokens": 298,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/monitor-incidents/2af2c6c90b8148b083db70298e36743f/model-review-001/generation/answer.txt",
+      "sha256": "ffff54c86c1631a077cbeec161532ec7868839264e94fb88e8d3ce4730b8db0b",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 16620,
+        "output_tokens": 436,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/monitor-incidents/37254a97597147969cffaf64ad57e185/model-review-001/generation/answer.txt",
+      "sha256": "9712ba9357ddfedcbbea7ef0baeff580b866d6a76f3a3f8cec37e61e73d548a3",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 970,
+        "output_tokens": 304,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/monitor-incidents/8634c685114846ae82ed4f1b66697e08/comparison-context-001/timeline/generation/answer.txt",
+      "sha256": "880d1ad3d606130e12e3498a41eb9c12ef198eba8cf156a6ae6d394a3f73f7ce",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 7228,
+        "output_tokens": 368,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/monitor-incidents/8634c685114846ae82ed4f1b66697e08/model-review-001/generation/answer.txt",
+      "sha256": "9df784569466fa2598e78fa9ecdc70074d133ed7b174aa5b28438909dcd074ff",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 4552,
+        "output_tokens": 346,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/monitor-incidents/d960815dcd5641eca13be85f354050ad/model-review-001/generation/answer.txt",
+      "sha256": "258dc655b8cd725e466e9477692f3f0e0326a15c7fd83d148c0a723db6149170",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 12772,
+        "output_tokens": 361,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/monitor-incidents/fa1a060b4fcc476aa802a3ed2092f0bc/model-review-001/generation/answer.txt",
+      "sha256": "606b0e70562ad4b43c28b417cc8818c9db71759677262c737b2c9767300d19f0",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 966,
+        "output_tokens": 273,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/raw/pipeline-003-model-001/model/answer.txt",
+      "sha256": "a73b7f2fa3d96d025f17dbe455b4a8480745a9c2001f2db28ac2372b343389ee",
+      "category": "historical_development_output",
+      "partition": "unassigned",
+      "generation": {
+        "model": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "seed": 42,
+        "input_tokens": 8556,
+        "output_tokens": 702,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/ui-assessment-demo-001/incidents/f970acbc0f064cbf9debebdc95a3a61f/model-review-001/generation/answer.txt",
+      "sha256": "c19647e4c67874849ea16e609f5aa861b67b48d25365bb44fae0e31bb215d014",
+      "category": "synthetic_ui_demo",
+      "partition": "unassigned",
+      "generation": {
+        "model": "DEMO — модель не запускалась",
+        "revision": null,
+        "seed": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "token_limit_reached": false
+      }
+    },
+    {
+      "path": "results/ui-assessment-demo-002/incidents/d284d8d7a86548919f08cdcbe9c1f47e/model-review-001/generation/answer.txt",
+      "sha256": "c19647e4c67874849ea16e609f5aa861b67b48d25365bb44fae0e31bb215d014",
+      "category": "synthetic_ui_demo",
+      "partition": "unassigned",
+      "generation": {
+        "model": "DEMO — модель не запускалась",
+        "revision": null,
+        "seed": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "token_limit_reached": false
+      }
+    }
+  ],
+  "identical_answer_groups": [
+    [
+      "results/context-comparison-001/A-seed-42/answer.txt",
+      "results/raw/diagnosis-20261022T124337551675Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-001/A-seed-43/answer.txt",
+      "results/raw/diagnosis-20261022T130044163465Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-001/A-seed-44/answer.txt",
+      "results/raw/diagnosis-20261022T130835608952Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-001/B-seed-42/answer.txt",
+      "results/context-comparison-001/duplicates/B-seed-42-repeat/answer.txt",
+      "results/raw/diagnosis-20261022T125043398253Z/answer.txt",
+      "results/raw/diagnosis-20261022T125620193278Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-001/B-seed-43/answer.txt",
+      "results/raw/diagnosis-20261022T130111149933Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-001/B-seed-44/answer.txt",
+      "results/raw/diagnosis-20261022T130904230565Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-001/C-seed-42/answer.txt",
+      "results/raw/diagnosis-20261022T125949523147Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-001/C-seed-43/answer.txt",
+      "results/raw/diagnosis-20261022T130143290278Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-001/C-seed-44/answer.txt",
+      "results/raw/diagnosis-20261022T130929958776Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-002/A-seed-42/answer.txt",
+      "results/raw/diagnosis-20261102T190940587546Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-002/A-seed-43/answer.txt",
+      "results/raw/diagnosis-20261102T191406028599Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-002/A-seed-44/answer.txt",
+      "results/raw/diagnosis-20261102T191649025204Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-002/B-seed-42/answer.txt",
+      "results/raw/diagnosis-20261102T191127787696Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-002/B-seed-43/answer.txt",
+      "results/raw/diagnosis-20261102T191441805497Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-002/B-seed-44/answer.txt",
+      "results/raw/diagnosis-20261102T191723037249Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-002/C-seed-42/answer.txt",
+      "results/raw/diagnosis-20261102T191258919558Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-002/C-seed-43/answer.txt",
+      "results/raw/diagnosis-20261102T191517641319Z/answer.txt"
+    ],
+    [
+      "results/context-comparison-002/C-seed-44/answer.txt",
+      "results/raw/diagnosis-20261102T191805695110Z/answer.txt"
+    ],
+    [
+      "results/diagnosis-001/answer.txt",
+      "results/raw/diagnosis-20261021T122854609061Z/answer.txt"
+    ],
+    [
+      "results/raw/incident-003-pair-001/with-rules-seed-42/answer.txt",
+      "results/raw/pipeline-003-model-001/model/answer.txt"
+    ],
+    [
+      "results/raw/method-dev-001/P0-seed-42/answer.txt",
+      "results/raw/method-dev-002/P0-seed-42/answer.txt"
+    ],
+    [
+      "results/raw/method-dev-001/P0-seed-43/answer.txt",
+      "results/raw/method-dev-002/P0-seed-43/answer.txt"
+    ],
+    [
+      "results/raw/method-dev-001/P0-seed-44/answer.txt",
+      "results/raw/method-dev-002/P0-seed-44/answer.txt"
+    ],
+    [
+      "results/ui-assessment-demo-001/incidents/f970acbc0f064cbf9debebdc95a3a61f/model-review-001/generation/answer.txt",
+      "results/ui-assessment-demo-002/incidents/d284d8d7a86548919f08cdcbe9c1f47e/model-review-001/generation/answer.txt"
+    ]
+  ]
+}
