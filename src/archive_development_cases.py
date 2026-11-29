@@ -10,7 +10,8 @@ from pathlib import Path
 from incident_model_view import load_model_review
 
 CASES = {'C01': '2af2c6c90b8148b083db70298e36743f',
-         'C03': 'd960815dcd5641eca13be85f354050ad'}
+         'C03': 'd960815dcd5641eca13be85f354050ad',
+         'C04': '2d193c89c6504c60bd97f433b73cab45'}
 
 
 def write_archive(output, files, record):
@@ -69,7 +70,7 @@ def archive_cases(repo, output):
     record = write_archive(output, files, {'schema': 1,
         'created_at': datetime.now(timezone.utc).isoformat(), 'repository_head': commit,
         'cases': summaries,
-        'scope': 'Два случая разработки, не независимая оценка эффективности. '
+        'scope': 'Случаи разработки, не независимая оценка эффективности. '
                  'Архив материалов инцидентов; база мониторинга и очередь VK не включены. '
                  'Текущие автозамечания не заменяют исходные ответы и ручные оценки.'})
     for row in summaries:

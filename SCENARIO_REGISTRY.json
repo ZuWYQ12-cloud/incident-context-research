@@ -13,10 +13,13 @@
       "partition": "development",
       "held_out_eligible": false,
       "reason": "Ответ и материалы просмотрены; использованы для разработки подготовки контекста и проверок.",
-      "gold_status": "assistant_draft_requires_human_review",
+      "gold_status": "author_agreed_with_conclusions_not_independent_review",
       "provenance": "results/raw/monitor-incidents/2af2c6c90b8148b083db70298e36743f/model-review-001",
-      "related_candidates": ["experiments/context-method-dev/incident-002-sources.json"],
-      "relation_status": "Тот же класс ошибки; связь исходных сценариев и шаблонов требует проверки. Не распределять автоматически между частями."
+      "related_candidates": [
+        "experiments/context-method-dev/incident-002-sources.json"
+      ],
+      "relation_status": "Тот же класс ошибки; связь исходных сценариев и шаблонов требует проверки. Не распределять автоматически между частями.",
+      "gold_review_file": "DEVELOPMENT_GOLD_REVIEW_2026-11-29.json"
     },
     {
       "case_id": "C03",
@@ -27,17 +30,61 @@
       "partition": "development",
       "held_out_eligible": false,
       "reason": "Материалы и ответ просмотрены; использованы для разработки отбора traceback.",
-      "gold_status": "assistant_draft_requires_human_review",
+      "gold_status": "author_agreed_with_conclusions_not_independent_review",
       "provenance": "results/raw/monitor-incidents/d960815dcd5641eca13be85f354050ad/model-review-001",
-      "related_candidates": ["experiments/context-method-dev/incident-003-pair/input.json"],
-      "relation_status": "Тот же класс ошибки; учитывать общий стенд и сценарий при разделении."
+      "related_candidates": [
+        "experiments/context-method-dev/incident-003-pair/input.json"
+      ],
+      "relation_status": "Тот же класс ошибки; учитывать общий стенд и сценарий при разделении.",
+      "gold_review_file": "DEVELOPMENT_GOLD_REVIEW_2026-11-29.json"
+    },
+    {
+      "case_id": "C04",
+      "incident_id": "2d193c89c6504c60bd97f433b73cab45",
+      "family": "name_resolution",
+      "operator_intervention": "Замена имени db на db-unresolvable.invalid в DATABASE_URL API; остальные части URL сохранены",
+      "observed_signature": "failed to resolve host 'db-unresolvable.invalid'",
+      "partition": "development",
+      "held_out_eligible": false,
+      "reason": "Сценарий создан и ответ просмотрен в ходе разработки данных.",
+      "gold_status": "not_prepared",
+      "assessment_status": "requires_archive_verification",
+      "provenance": "results/raw/monitor-incidents/2d193c89c6504c60bd97f433b73cab45/model-review-001",
+      "scenario_run": "results/raw/20261129T142248-C04-monitor-15217",
+      "related_candidates": [
+        "results/raw/20261129T141240-C04-monitor-11837"
+      ],
+      "relation_status": "Первый запуск того же сценария прошёл без монитора; повтор с монитором не является независимым случаем.",
+      "model_observed_output_tokens": 347,
+      "observed_answer_issues": [
+        "/tasks ошибочно приписан HTTP 503 вместо 500",
+        "Необоснованное утверждение о совпадении времён",
+        "Неопределённая формулировка о синхронизации имени БД",
+        "HTTP-1 неверно использован как опора для ошибки разрешения имени"
+      ],
+      "automatically_flagged": [
+        "possible_http_status_mismatch"
+      ]
     }
   ],
   "pending_families": [
-    {"family": "api_process_or_connectivity", "status": "historical_development_cases_need_provenance_mapping", "note": "Завершение процесса и отказ соединения не равны доказанной причине остановки контейнера."},
-    {"family": "name_resolution", "status": "new_cases_not_collected"},
-    {"family": "relation_or_schema", "status": "new_cases_not_collected"},
-    {"family": "insufficient_or_conflicting_evidence", "status": "new_cases_not_collected"}
+    {
+      "family": "api_process_or_connectivity",
+      "status": "historical_development_cases_need_provenance_mapping",
+      "note": "Завершение процесса и отказ соединения не равны доказанной причине остановки контейнера."
+    },
+    {
+      "family": "name_resolution",
+      "status": "one_development_case_collected_no_held_out_cases"
+    },
+    {
+      "family": "relation_or_schema",
+      "status": "new_cases_not_collected"
+    },
+    {
+      "family": "insufficient_or_conflicting_evidence",
+      "status": "new_cases_not_collected"
+    }
   ],
   "split_rules": [
     "Все копии, seeds, варианты контекста и производные одного исходного сценария остаются в одной части.",
