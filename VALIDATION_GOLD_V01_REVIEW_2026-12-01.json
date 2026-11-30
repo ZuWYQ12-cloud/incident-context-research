@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "recorded_date": "2026-12-01",
+  "reviewer": "Малахов Артём Сергеевич",
+  "decision": "conclusions_agreed",
+  "review_scope": "Автор проекта согласился с изложенными выводами эталона V01 до просмотра сохранённого ответа модели, согласно переписке.",
+  "preparation": "Эталон подготовлен ИИ-ассистентом по архиву контекста без ответа модели.",
+  "independent_expert_review": false,
+  "draft_file": "VALIDATION_GOLD_V01_DRAFT.json",
+  "draft_sha256": "27058f99447cb8446fdb21ad2a0126ef8c7fa5aa8bffb00aea14ee09c43d2a2c",
+  "examples": [
+    {
+      "case_id": "V01",
+      "incident_id": "3b4a6d1a5ae349dbb95a6010c8889bec",
+      "prompt_sha256": "a7955719d72421ab90806e9ac346710cbff148035fc04f089a414f7150296bcb",
+      "answer_sha256": "ef757c6c1a47b0902879a01bc2c4706dcdf2a1acdea12f380ce2d1672896fad7",
+      "decision": "conclusions_agreed"
+    }
+  ],
+  "technical_check": {
+    "file": "VALIDATION_GOLD_V01_CHECK.json",
+    "sha256": "0aff30c6170d50520a18ac145a3bac28cf5e13bb38668aae6e8b8126dfec2a01",
+    "matched_checks": 5
+  },
+  "chronology": {
+    "generation_before_reference_finalization": true,
+    "user_reported_answer_unread": true,
+    "reference_author_did_not_access_model_answer": true
+  },
+  "partition": "validation_candidate",
+  "origin_audit": "pending",
+  "training_export_allowed": false,
+  "limitations": [
+    "Это согласие с выводами, не независимая экспертная оценка каждого утверждения.",
+    "Эталон окончательно зафиксирован после генерации, но до просмотра ответа.",
+    "Исторические пересечения сценария ещё не проверены.",
+    "Исходный черновик и ответ модели не изменены."
+  ]
+}

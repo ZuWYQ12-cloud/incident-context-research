@@ -1,0 +1,43 @@
+{
+  "case_id": "V01",
+  "draft_sha256": "27058f99447cb8446fdb21ad2a0126ef8c7fa5aa8bffb00aea14ee09c43d2a2c",
+  "answer_sha256": "ef757c6c1a47b0902879a01bc2c4706dcdf2a1acdea12f380ce2d1672896fad7",
+  "prompt_sha256": "a7955719d72421ab90806e9ac346710cbff148035fc04f089a414f7150296bcb",
+  "checks": [
+    {
+      "ref": "HTTP-1",
+      "path": "/health/live",
+      "http_status": 200
+    },
+    {
+      "ref": "HTTP-2",
+      "path": "/health/ready",
+      "http_status": 503
+    },
+    {
+      "ref": "HTTP-3",
+      "path": "/tasks",
+      "http_status": 500
+    },
+    {
+      "ref": "API",
+      "quote": "database \"eval_missing_v01\" does not exist"
+    },
+    {
+      "ref": "DB",
+      "quote": "database \"eval_missing_v01\" does not exist"
+    }
+  ],
+  "source_sha256": {
+    "manifest.json": "56b09a0dfbe08575bf1d52972de73a2c7e3bc746fe1e301398cb87ec769ef682",
+    "health_live.body": "bc24b0b5a305d5afc198c725890c8fb91053be2dbd8672779de73cac19a008fa",
+    "health_ready.body": "383330cc89eab09f6ad2f1d3a6fe9261fac9a7fe7b1a077f30ea87066fbcbd8d",
+    "tasks.body": "e41656eb2ba6c6293bf6dd928e5a88cdbc50535cab661c1969e0f598e497ed62",
+    "container-logs/manifest.json": "c3a74d285a146f2a7f1bab9711801d27e9362c6775a6c8e836bb76b0083a351c",
+    "container-logs/api.stdout.log": "4e9d59d8c033a54bbac60f1894732b5cb7514e2c1a572f578b02389be95cb7ac",
+    "container-logs/db.stdout.log": "bf237b07da1709ea929b508fc2aca69618802c7b4b2451de9f9809f8b964702a"
+  },
+  "answer_read": false,
+  "semantic_review": "pending",
+  "archive_sha256": "2261d9ddc156d82a1cd912d2058c85e86be9fc464beeb0b27b403d665c836940"
+}
