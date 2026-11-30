@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "recorded_date": "2026-12-01",
+  "reviewer": "Малахов Артём Сергеевич",
+  "preparation": "Эталонный ответ C05 подготовлен ИИ-ассистентом по сохранённому запросу и материалам инцидента.",
+  "review_scope": "Автор проекта подтвердил согласие с изложенными выводами в переписке.",
+  "decision": "conclusions_agreed",
+  "independent_expert_review": false,
+  "draft_file": "DEVELOPMENT_GOLD_C05_DRAFT.json",
+  "draft_sha256": "6c89664a93dba282d8d0677cdc2dfdc83e3ec9b759b1438083f2805c74930c0f",
+  "examples": [
+    {
+      "case_id": "C05",
+      "incident_id": "8616a72792aa425fa0207570e9f874ea",
+      "answer_sha256": "e7ec0054c4a8ec9fb9cfed353f57158000709166c2b370e3153d0f116e5b2d83",
+      "decision": "conclusions_agreed"
+    }
+  ],
+  "technical_check": {
+    "file": "c05-verification/gold-C05-check.json",
+    "matched_checks": 6,
+    "basis": "Проверка выполнена по распакованному архиву C05-20261130T215853Z.zip; снимок и запрос проверены загрузчиком отчёта."
+  },
+  "limitations": [
+    "Исходная оценка ответа Qwen issues_found не изменяется.",
+    "C05 остаётся случаем разработки, не независимым тестом.",
+    "Исходный черновик не изменён; согласие хранится отдельно."
+  ]
+}

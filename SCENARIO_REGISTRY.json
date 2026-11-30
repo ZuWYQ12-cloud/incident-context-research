@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "status": "draft",
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "scope": "Реестр происхождения; разделение обучения и независимой проверки ещё не утверждено.",
   "cases": [
     {
@@ -66,6 +66,32 @@
         "possible_http_status_mismatch"
       ],
       "gold_review_file": "DEVELOPMENT_GOLD_C04_REVIEW_2026-11-29.json"
+    },
+    {
+      "case_id": "C05",
+      "incident_id": "8616a72792aa425fa0207570e9f874ea",
+      "family": "relation_or_schema",
+      "operator_intervention": "Сценарий установил search_path=pg_catalog для eval_auth в production, затем выполнил RESET. Таблица и её права не менялись.",
+      "observed_signature": "relation \"production_tasks\" does not exist",
+      "partition": "development",
+      "held_out_eligible": false,
+      "reason": "Сценарий и ответ просмотрены при разработке данных.",
+      "gold_status": "author_agreed_with_conclusions_not_independent_review",
+      "assessment_status": "current_issues_found_verified_from_archive",
+      "provenance": "results/raw/monitor-incidents/8616a72792aa425fa0207570e9f874ea/model-review-001",
+      "related_candidates": [
+        "results/raw/20261130T213519-C05-monitor-2000"
+      ],
+      "relation_status": "Первый запуск без записи инцидента монитором; повтор относится к тому же сценарию. Путь операторских материалов повторного запуска ещё не получен.",
+      "model_observed_output_tokens": 450,
+      "observed_answer_issues": [
+        "UndefinedTable ошибочно назван потерей связи с БД и API",
+        "Отсутствие таблицы утверждается без проверки базы, схемы и search_path",
+        "API и DB перепутаны с идентификаторами HTTP-наблюдений"
+      ],
+      "automatically_flagged": [],
+      "automatic_check_status": "no_matches",
+      "gold_review_file": "DEVELOPMENT_GOLD_C05_REVIEW_2026-12-01.json"
     }
   ],
   "pending_families": [
@@ -80,7 +106,7 @@
     },
     {
       "family": "relation_or_schema",
-      "status": "new_cases_not_collected"
+      "status": "one_development_case_collected_no_held_out_cases"
     },
     {
       "family": "insufficient_or_conflicting_evidence",
@@ -93,6 +119,6 @@
     "Новые временные метки и имена пользователей не создают независимый сценарий.",
     "Похожие случаи из одного семейства требуют проверки на утечку шаблонов; общность класса ошибки сама по себе не устанавливает независимость.",
     "Операторская причина не включается в модельный вход, если она не входит в доступные наблюдения.",
-    "C01/C03 не назначаются независимыми тестовыми данными даже после исправления ответов."
+    "C01/C03/C04/C05 не назначаются независимыми тестовыми данными даже после исправления ответов."
   ]
 }

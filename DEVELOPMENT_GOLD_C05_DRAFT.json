@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "status": "assistant_draft_requires_human_review",
+  "purpose": "Эталон C05 для разработки; не независимый тест и не готовый обучающий набор.",
+  "limitations": [
+    "Ответ подготовлен ИИ-ассистентом; содержательное согласование автором ожидается.",
+    "Проверка опорных фактов не подтверждает обоснованность каждого утверждения.",
+    "Операторское действие хранится отдельно от ответа и не является доступным модели доказательством."
+  ],
+  "examples": [{
+    "case_id": "C05",
+    "incident_id": "8616a72792aa425fa0207570e9f874ea",
+    "prompt_file": "results/raw/monitor-incidents/8616a72792aa425fa0207570e9f874ea/model-review-001/prompt.txt",
+    "prompt_sha256": "a97f56b7624cf6e5ff562bfc791d67e6f49ac5a363472e896b0f8eb31abdccc7",
+    "human_approved": false,
+    "answer": "1. Что подтверждено?\n/health/live вернул HTTP 200 [HTTP-1], /health/ready — 503 [HTTP-2], /tasks — 500 [HTTP-3]. В журнале API зарегистрирована ошибка psycopg.errors.UndefinedTable: relation \"production_tasks\" does not exist [API]. Журнал PostgreSQL содержит такое же сообщение и запросы SELECT к production_tasks [DB].\n\n2. Какое объяснение поддерживается?\nПри выполнении SQL-запросов отношение production_tasks не найдено в контексте подключения [API, DB]. Это поддерживает объяснение отказа операций, использующих эту таблицу. UndefinedTable не является сообщением о потере соединения: PostgreSQL зарегистрировал ошибку обработки SQL. Эти сведения не доказывают физическое отсутствие или удаление таблицы; возможны иной контекст базы, схема или search_path.\n\n3. Что неизвестно?\nНе установлено, почему отношение не найдено: отсутствует ли оно в нужной базе или недоступно по используемому имени в текущем пути поиска. Фактическое значение search_path, инициатор и конкретное изменение не подтверждены. Точный момент возникновения сбоя нельзя приравнивать к первому неуспешному замеру или подтверждению инцидента. По HTTP 200 для /health/live нельзя заключить, что операции с БД исправны.\n\n4. Какие две проверки выполнить?\nПроверить current_database(), current_user и SHOW search_path в подключении с теми же настройками и ролью, что использует API. Проверить наличие production_tasks и её схему через системный каталог, сопоставить с ожидаемой схемой приложения и сравнить разрешение неквалифицированного и полного имени отношения в том же подключении.",
+    "evidence_checks": [
+      {"ref": "HTTP-1", "path": "/health/live", "http_status": 200},
+      {"ref": "HTTP-2", "path": "/health/ready", "http_status": 503},
+      {"ref": "HTTP-3", "path": "/tasks", "http_status": 500},
+      {"refs": ["API", "DB"], "required_substring": "relation \"production_tasks\" does not exist"},
+      {"refs": ["DB"], "required_substring": "SELECT id FROM production_tasks LIMIT 1"}
+    ],
+    "operator_only_fact_not_in_answer": "Сценарий установил search_path=pg_catalog для eval_auth в production, затем выполнил RESET. Таблица и её права не менялись.",
+    "unsupported_claims_to_avoid": ["Потеря связи с БД или API из-за UndefinedTable", "Таблица удалена", "Изменение search_path доказано журналом ошибки", "API и DB являются идентификаторами HTTP-наблюдений"]
+  }]
+}
